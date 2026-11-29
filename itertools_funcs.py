@@ -57,5 +57,5 @@ ITERTOOLS_HELP = [
 
 # Import detection
 IMPORT_NAME = "itertools"
-IMPORT_CHECK = "itertools\."
+IMPORT_CHECK = r"itertools\."
 IMPORT_STATEMENT = "import itertools"
