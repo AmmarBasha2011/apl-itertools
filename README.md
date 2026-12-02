@@ -34,6 +34,10 @@
 | `زوجي` | `itertools.zip_longest` | دالة |
 | `فلتر` | `filter` | دالة |
 | `خريطة` | `map` | دالة |
+| `تباديل_مع_إرجاع` | `itertools.product` | دالة |
+| `تجميع_من_قوائم` | `itertools.chain.from_iterable` | دالة |
+| `سلسلة` | `itertools.chain` | دالة |
+| `فلترة_خاطئة` | `itertools.filterfalse` | دالة |
 
 ## الملفات
 

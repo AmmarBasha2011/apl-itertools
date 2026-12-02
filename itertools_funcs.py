@@ -25,6 +25,10 @@ ITERTOOLS_FUNCS = {
     "زوجي": "itertools.zip_longest",
     "فلتر": "filter",
     "خريطة": "map",
+    "تباديل_مع_إرجاع": "itertools.product",
+    "تجميع_من_قوائم": "itertools.chain.from_iterable",
+    "سلسلة": "itertools.chain",
+    "فلترة_خاطئة": "itertools.filterfalse",
 }
 
 ITERTOOLS_PATTERN = r"(?<![\w.\u0600-\u06FF])(" + "|".join(sorted(ITERTOOLS_FUNCS.keys(), key=len, reverse=True)) + r")\s*\("
