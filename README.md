@@ -22,8 +22,9 @@
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
-| `تكرار_لا نهائي` | `itertools.cycle` | دالة |
-| `كرر_لا نهائي` | `itertools.repeat` | دالة |
+| `عد_لا_نهائي` | `itertools.count` | دالة |
+| `تكرار_لا_نهائي` | `itertools.cycle` | دالة |
+| `كرر_لا_نهائي` | `itertools.repeat` | دالة |
 | `تجميع` | `itertools.chain` | دالة |
 | `ضغط` | `itertools.compress` | دالة |
 | `قطّع` | `itertools.islice` | دالة |

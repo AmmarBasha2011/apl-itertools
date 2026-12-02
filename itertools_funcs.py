@@ -5,8 +5,9 @@ Transpiles Arabic itertools keywords to Python itertools module calls
 
 ITERTOOLS_FUNCS = {
     # مكررات لا نهائية (Infinite Iterators)
-    "تكرار_لا نهائي": "itertools.cycle",
-    "كرر_لا نهائي": "itertools.repeat",
+    "عد_لا_نهائي": "itertools.count",
+    "تكرار_لا_نهائي": "itertools.cycle",
+    "كرر_لا_نهائي": "itertools.repeat",
     
     # مكررات منتهية (Finite Iterators)
     "تجميع": "itertools.chain",
@@ -36,9 +37,9 @@ ITERTOOLS_PATTERN = r"(?<![\w.\u0600-\u06FF])(" + "|".join(sorted(ITERTOOLS_FUNC
 # Help text for CLI
 ITERTOOLS_HELP = [
     "# مكررات لا نهائية (Infinite Iterators)",
-    "عد_لا نهائي(بداية, خطوة) - عد لا نهائي",
-    "تكرار_لا نهائي(تسلسل)    - تكرار لا نهائي",
-    "كرر_لا نهائي(قيمة, مرة) - تكرار قيمة",
+    "عد_لا_نهائي(بداية, خطوة) - عد لا نهائي",
+    "تكرار_لا_نهائي(تسلسل)    - تكرار لا نهائي",
+    "كرر_لا_نهائي(قيمة, مرة) - تكرار قيمة",
     "# مكررات منتهية (Finite Iterators)",
     "تجميع(ت1, ت2, ...)      - تجميع المكررات",
     "تجميع_من_قوائم(قوائم)    - تجميع قوائم",
@@ -48,10 +49,10 @@ ITERTOOLS_HELP = [
     "# توليفات (Combinatoric)",
     "ناتج_ديكارتي(ت1, ت2)   - ناتج ديكارتي",
     "توافيق_مع_إرجاع(ت, ر)  - توافيق مع إرجاع",
-    "تباديل_مع_إرجاع(ت1, ت2) - تباديل مع إرجاع",
+    "تباديل_مع_إرجاع(ت, repeat=ر) - نفس itertools.product (تكرار المكرر ر مرة)",
     "# مساعدة (Helpers)",
     "تراكم(مكرر)             - تراكمي",
-    "زوجي(ت1, ت2, حشو)      - زوجي",
+    "زوجي(ت1, ت2, fillvalue=حشو) - zip_longest",
     "اجمع_مفتاح(مكرر, مفتاح)  - تجميع بمفتاح",
     "# دوال مضمنة بديلة (Alternative Built-ins)",
     "فلتر(د, تسلسل)         - فلتر",
